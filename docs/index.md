@@ -22,3 +22,25 @@ to get these projects running on your machine.
 The API page is not always easy to read at first,
 but it becomes useful as you get more comfortable with project structure,
 modules, functions, and docstrings.
+
+## Custom Project
+
+### Basis
+
+I started with the provided datafun-06-applied example project, which uses a subset of Our World in Data CO2 emissions data. The dataset includes country, year, population, GDP, CO2 emissions, CO2 per capita, and related greenhouse gas measures.
+
+### Phase 4 Modifications
+
+For Phase 4, I copied the original example script into a new file named `webb_case.py` so the original example would remain unchanged. I made a small technical modification by adding a custom log message showing that the analysis was completed by James Webb.
+
+I verified the modification worked by running:
+
+`uv run python -m datafun.webb_case`
+
+The script completed successfully and displayed my custom log message in the terminal output.
+
+### Phase 5 Custom Project
+
+For Phase 5, I expanded the analysis by adding a custom summary that identifies the top three countries by average CO2 emissions per capita. This allowed me to apply the existing EDA workflow to a specific question about differences between countries.
+
+This project helped me practice reading Python code, safely modifying a working project, using pandas groupby calculations, and interpreting results from a tabular dataset. These skills could be applied to healthcare operations, education data, finance data, or other datasets where patterns and group comparisons are important.

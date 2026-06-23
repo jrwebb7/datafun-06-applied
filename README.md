@@ -171,6 +171,14 @@ Press `Ctrl+c` (both keys together) or `Ctrl+Z` then `Enter` on Windows.
  | INFO | P06 | Executed successfully!
  | INFO | P06 | ========================
 ```
+## Custom Project Notes
+
+For my custom project, I copied the provided example script and created `src/datafun/webb_case.py`.
+
+To run my custom analysis:
+
+```shell
+uv run python -m datafun.webb_case
 
 ## Findings and Visuals
 
